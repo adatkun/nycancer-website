@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interventional Radiology & Oncology | NY Imaging Specialists</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://use.typekit.net/ike4wxa.css" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/header2.css" />
+  <link rel="stylesheet" href="/css/footer.css" />
+
+  <style>
+    /* Jump Link in Hero */
+    .hero-jump-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 16px;
+      font-weight: 500;
+      margin-top: 24px;
+      padding: 12px 24px;
+      border: 2px solid rgba(255, 255, 255, 0.4);
+      border-radius: var(--radius-full);
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .hero-jump-link:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.7);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .hero-jump-link i {
+      transition: transform 0.3s ease;
+    }
+
+    .hero-jump-link:hover i {
+      transform: translateY(3px);
+    }
+
+    /* Clickable Prep Card Link */
+    .prep-card-link {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.3s ease;
+    }
+
+    .prep-card-link:hover {
+      text-decoration: none;
+    }
+
+    .prep-card-link .prep-card {
+      border: 2px solid rgba(35, 115, 138, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .prep-card-link:hover .prep-card {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-xl);
+      border-color: var(--nyi-teal);
+    }
+
+    .prep-card-link .prep-card .cta-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--nyi-teal);
+      font-weight: 600;
+      font-size: 16px;
+      margin-top: 16px;
+      transition: all 0.3s ease;
+    }
+
+    .prep-card-link:hover .prep-card .cta-arrow {
+      color: var(--nyi-navy);
+    }
+
+    .prep-card-link:hover .prep-card .cta-arrow i {
+      transform: translateX(4px);
+    }
+
+    .prep-card-link .prep-card .cta-arrow i {
+      transition: transform 0.3s ease;
+    }
+
+    /* Procedure Links List */
+    .procedure-links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 12px;
+    }
+
+    .procedure-link-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 20px;
+      background: var(--bg-white);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      color: var(--text-primary);
+      font-size: 16px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .procedure-link-item:hover {
+      background: var(--bg-light);
+      border-color: var(--nyi-teal);
+      color: var(--nyi-teal);
+      transform: translateX(5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .procedure-link-item i.fa-arrow-right {
+      margin-left: auto;
+      font-size: 14px;
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+
+    .procedure-link-item:hover i.fa-arrow-right {
+      opacity: 1;
+    }
+
+    .procedure-link-item i.fa-circle-dot {
+      color: var(--nyi-teal);
+      font-size: 10px;
+    }
+  </style>
+  <link rel="stylesheet" href="/css/refresh.css">
+</head>
+<body>
+
+  <!-- Header (loaded by components.js) -->
+  <div id="header-placeholder"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="/">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <a href="/services">Services</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>IR</span>
+      </nav>
+
+      <h1>Interventional Radiology &amp; Oncology</h1>
+      <p class="hero-subtitle">
+        Minimally invasive, image-guided procedures designed to diagnose and treat cancer and other conditions with less pain, lower risk, and faster recovery.
+      </p>
+
+      <a href="#procedures" class="hero-jump-link">
+        <i class="fas fa-list"></i> View All Procedures <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- 1. What Is IR Section -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="content-image-grid">
+        <div class="content-block">
+          <h2>What Is Interventional Radiology?</h2>
+          <p>
+            Interventional radiology is a cutting-edge field of medicine that uses minimally invasive approaches to treat many conditions which otherwise would require more invasive surgery.
+          </p>
+          <p>
+            Interventional Radiologists perform these procedures using image guidance such as X-ray, CT, ultrasound, and MRI to precisely navigate to the treatment area.
+          </p>
+          <p>
+            Many procedures are performed with small needle or catheter access, which often means fewer complications and a faster return to normal activities.
+          </p>
+        </div>
+
+        <div class="image-block">
+          <img
+            src="/img/ir_drabkin2.jpg"
+            alt="Interventional Radiology Procedure"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. How IR Works / Benefits Section -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="content-image-grid">
+        <div class="image-block">
+          <img
+            src="/img/ir_person.jpeg"
+            alt="Image-Guided Treatment Technology"
+          />
+        </div>
+
+        <div class="content-block">
+          <h2>How Interventional Radiology Works</h2>
+          <p>
+            Patients who have interventional radiological procedures do not need a large incision and often do not require general anesthesia.
+          </p>
+          <p>
+            In many cases, these procedures are less risky, and recovery times are shorter than with traditional surgery.
+          </p>
+          <p>
+            Most patients are able to go home within a few hours of their procedure.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature Cards -->
+      <div class="grid grid-cols-4 mt-5">
+        <div class="info-card teal-icon no-hover">
+          <i class="fas fa-bandage"></i>
+          <h4>Small Access Point</h4>
+          <p>Many treatments use needle or catheter access instead of a large incision.</p>
+        </div>
+
+        <div class="info-card teal-icon no-hover">
+          <i class="fas fa-heart-pulse"></i>
+          <h4>Lower Risk</h4>
+          <p>Minimally invasive procedures often reduce complication risk and discomfort.</p>
+        </div>
+
+        <div class="info-card teal-icon no-hover">
+          <i class="fas fa-person-walking"></i>
+          <h4>Faster Recovery</h4>
+          <p>Many patients return to normal activities sooner than with traditional surgery.</p>
+        </div>
+
+        <div class="info-card teal-icon no-hover">
+          <i class="fas fa-house-medical"></i>
+          <h4>Same-Day Care</h4>
+          <p>Most patients go home within a few hours, depending on the procedure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. What to Expect & 4. Preparing -->
+  <section class="section section-white">
+    <div class="container">
+      <h2 class="section-heading">Preparing for Your IR Procedure</h2>
+      <p class="section-subheading">
+        Review important information about what to expect and how to prepare for your visit.
+      </p>
+
+      <div class="grid grid-cols-2">
+        <a href="https://nyimaging.com/what-to-expect/interventional-radiology" class="prep-card-link">
+          <div class="prep-card">
+            <h4><i class="fas fa-calendar-check"></i> What To Expect</h4>
+            <p>Learn how to prepare for an interventional radiology visit.</p>
+            <span class="cta-arrow">Learn More <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="/services/interventional-radiology/pre-procedural-instructions.html" class="prep-card-link">
+          <div class="prep-card">
+            <h4><i class="fas fa-clipboard-list"></i> Pre-Procedural Instructions</h4>
+            <p>Important preparation details including medications, fasting guidelines, and what to bring.</p>
+            <span class="cta-arrow">View Instructions <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Procedures Section -->
+  <section id="procedures" class="section section-light">
+    <div class="container">
+      <h2 class="section-heading">Our Interventional Radiology Procedures</h2>
+      <p class="section-subheading">
+        Select a procedure below to learn more about what to expect.
+      </p>
+
+      <div class="procedure-links-grid">
+        <a href="/services/interventional-radiology/hepatic-arterial-embolization.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Hepatic Arterial Embolization
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/ivc-filter-placement.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          IVC Filter Placement
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/joint-injections.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Joint Injections
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/mediport-placement.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Mediport Placement
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/nephrostomy-tube-placement.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Nephrostomy Tube Placement
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/paracentesis.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Paracentesis
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/percutaneous-needle-biopsy.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Percutaneous Needle Biopsy
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/prostate-artery-embolization.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Prostate Artery Embolization (PAE)
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/thermal-ablation.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Thermal Ablation
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/thoracentesis.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Thoracentesis
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="/services/interventional-radiology/uterine-fibroid-embolization.html" class="procedure-link-item">
+          <i class="fas fa-circle-dot"></i>
+          Uterine Fibroid Embolization
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. IR Treatments Section -->
+  <section class="section section-white">
+    <div class="container">
+      <h2 class="section-heading">Interventional Radiology Treatments</h2>
+      <p class="section-subheading">
+        Image-guided procedures that support diagnosis, treatment, and symptom relief.
+      </p>
+
+      <div class="grid grid-cols-2 mt-4">
+        <div class="prep-card">
+          <h4><i class="fas fa-microscope"></i> Diagnosis & Access</h4>
+          <p>
+            We help to diagnose cancers and other diseases with image-guided needle biopsies. We place ports and catheters in order to allow infusion of chemotherapy and other medications.
+          </p>
+        </div>
+
+        <div class="prep-card">
+          <h4><i class="fas fa-bullseye"></i> Cancer Treatments</h4>
+          <p>
+            We treat many types of cancer, primarily through arterial embolization and thermal ablation. For arterial embolization, we inject particles directly into the blood vessels that supply a tumor in order to cut off its blood supply.
+          </p>
+        </div>
+
+        <div class="prep-card">
+          <h4><i class="fas fa-fire"></i> Thermal Ablation</h4>
+          <p>
+            In thermal ablation, we use imaging to guide a needle to a target tumor and then destroy it with heat.
+          </p>
+        </div>
+
+        <div class="prep-card">
+          <h4><i class="fas fa-hand-holding-medical"></i> Additional Procedures</h4>
+          <p>
+            We also perform a variety of non-cancer-related procedures such as kyphoplasty and joint injections for pain, and uterine artery embolization for fibroids.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. The Machines Section -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="content-image-grid">
+        <div class="content-block">
+          <h2>Our Technology</h2>
+          <p>
+            We utilize the Philips Azurion Flex Arm, a state-of-the-art image-guided therapy system equipped with multiple features to help decrease procedure times and improve procedural outcomes.
+          </p>
+          <p>
+            This will be the first such unit installed on all of Long Island.
+          </p>
+        </div>
+
+        <div class="image-block">
+          <img
+            src="/img/ir_machine.jpg"
+            alt="Advanced Image-Guided Therapy System"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose NYI (loaded by components.js) -->
+  <div id="why-choose-nyi-placeholder"></div>
+
+  <!-- CTA Section -->
+  <section class="provider-cta-section">
+    <div class="cta-content">
+      <h2>Schedule Your Interventional Radiology Visit</h2>
+      <p>
+        To make an appointment, please call 516-407-6317 or email irscheduling@nyimaging.com.
+      </p>
+
+      <div class="cta-buttons">
+        <a href="tel:516-407-6317" class="btn btn-white">
+          <i class="fas fa-phone"></i> Call 516-407-6317
+        </a>
+        <a href="mailto:irscheduling@nyimaging.com" class="btn btn-outline">
+          <i class="fas fa-envelope"></i> Email Scheduling
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (loaded by components.js) -->
+  <div class="directory"><section class="associated"><h2>Where to find this service</h2><a href="/locations/lake-success.html">NY Imaging Lake Success ↗</a><a href="/locations/patchogue-214.html">NY Imaging Patchogue ↗</a></section></div><div id="footer-placeholder"></div>
+
+  <!-- JavaScript -->
+  
+  <script src="/js/components.js"></script>
+  <script src="/js/header-scroll.js"></script>
+
+</body>
+</html>
