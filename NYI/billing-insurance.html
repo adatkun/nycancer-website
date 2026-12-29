@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>New York Imaging Specialists | Advanced Diagnostic Imaging</title>
+  <title>Billing & Insurance | NY Imaging Specialists</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="https://use.typekit.net/ike4wxa.css">
   <link rel="stylesheet" href="/css/styles.css">
   <link rel="stylesheet" href="/css/header2.css">
   <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/refresh.css">
 </head>
 <body>
   <!-- Header Placeholder -->
@@ -66,7 +67,7 @@
           </div>
         </div>
 
-        <a href="https://simplecheckout.authorize.net/payment/CatalogPayment.aspx" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+        <a href="https://pay.nyimaging.com/patient/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
           <i class="fas fa-lock"></i>
           Make a Secure Payment
         </a>
@@ -75,17 +76,14 @@
         <div style="margin-top: 48px; padding-top: 40px; border-top: 1px solid rgba(0,0,0,0.1);">
           <h3 style="font-size: 22px; margin-bottom: 20px; color: var(--text-primary);">Need Billing Assistance?</h3>
           <p style="font-size: 16px; color: var(--text-secondary); margin-bottom: 16px;">
-            Our billing specialists are available to help answer your questions.
+            Call our main number and ask for billing assistance.
           </p>
           <div style="display: flex; justify-content: center; gap: 32px; flex-wrap: wrap;">
-            <a href="tel:+16315550123" style="display: flex; align-items: center; gap: 10px; color: var(--nyi-navy); font-weight: 600; font-size: 18px;">
+            <a href="tel:+18332694624" style="display: flex; align-items: center; gap: 10px; color: var(--nyi-navy); font-weight: 600; font-size: 18px;">
               <i class="fas fa-phone"></i>
-              (631) 555-0123
+              (833) 269-4624
             </a>
-            <a href="mailto:billing@nyimaging.com" style="display: flex; align-items: center; gap: 10px; color: var(--nyi-navy); font-weight: 600; font-size: 18px;">
-              <i class="fas fa-envelope"></i>
-              billing@nyimaging.com
-            </a>
+            
           </div>
         </div>
       </div>
@@ -114,8 +112,7 @@
         <div class="callout-box" style="background: rgba(35, 115, 138, 0.1); border-left-color: var(--nyi-teal);">
           <h3 style="color: var(--nyi-teal);"><i class="fas fa-info-circle"></i> Important Notes</h3>
           <ul style="margin: 16px 0 0 20px; color: var(--text-secondary); line-height: 1.8;">
-            <li><strong>MetroPlus</strong> is NOT accepted in Nassau & Suffolk County locations.</li>
-            <li><strong>MVP</strong> is ONLY accepted at our Orange County location.</li>
+            <li>Coverage can vary by plan, exam, location and provider. Please confirm coverage before scheduling.</li>
             <li>Please bring your insurance card and a valid photo ID to your appointment.</li>
             <li>We recommend verifying coverage with your insurance provider before your visit.</li>
           </ul>
@@ -128,7 +125,7 @@
         <p style="font-size: 17px; color: var(--text-secondary); margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto;">
           We're constantly expanding our network. Contact us to verify your coverage or discuss self-pay options.
         </p>
-        <a href="/contact" class="btn btn-secondary">
+        <a href="tel:+18332694624" class="btn btn-secondary">
           <i class="fas fa-comments"></i>
           Contact Us
         </a>
@@ -142,11 +139,11 @@
       <h2>Ready to Schedule Your Appointment?</h2>
       <p>Our team is here to help you navigate the scheduling and insurance verification process.</p>
       <div class="cta-buttons">
-        <a href="/appointments" class="btn btn-primary btn-lg">
+        <a href="https://ny.sherpahealth.ai/web-contact/nyimaging/" class="btn btn-primary btn-lg">
           <i class="fas fa-calendar-check"></i>
           Schedule Now
         </a>
-        <a href="tel:+16315550123" class="btn btn-secondary btn-lg">
+        <a href="tel:+18332694624" class="btn btn-secondary btn-lg">
           <i class="fas fa-phone"></i>
           Call Us
         </a>
@@ -158,58 +155,80 @@
   <div id="footer-placeholder"></div>
 
   <!-- JavaScript -->
-  <script src="/js/navigation.js"></script>
+  
   <script src="/js/components.js"></script>
   <script src="/js/header-scroll.js"></script>
   <script>
     // Insurance list data
     const insurances = [
-      "1199",
-      "Aetna",
-      "Affinity",
+      "Aetna Plans",
+      "Aetna Medicare Plans",
+      "Affinity Health Essential Plans",
+      "Affinity Health Medicare Plans",
+      "Affinity Health Medicaid Plan",
+      "AgeWell",
+      "Alicare",
       "American Indian Health Program",
-      "BC BS Medicaid (FKA HealthPlus)",
-      "BCBS",
-      "Centerlight Healthcare",
-      "Centivo",
-      "Cigna",
-      "Contigo Health",
-      "ElderPlan",
-      "Fidelis",
-      "First Health",
-      "GHI",
-      "Hamaspik",
-      "HCP",
-      "HFIC",
-      "HIP",
-      "Hotel Trade",
+      "American Plan Administrators",
+      "Care Connect",
+      "Cigna Health Plan",
+      "Coresource",
+      "Coordinated Benefits Plans",
+      "Coventry",
+      "Emblem Health Plans",
+      "Empire Blue Card",
+      "Empire Blue Cross Blue Shield Plans",
+      "Empire Blue Cross Blue Shield Essential",
+      "Empire Blue Cross Federal",
+      "Empire Mediblue",
+      "Empire Suffolk County",
+      "Energy Dept",
+      "FDNY WTC",
+      "Fidelis Health Essential Plans",
+      "Fidelis Health Medicare Plans",
+      "Fidelis Health Medicaid Plans",
+      "GEHA",
+      "GHI Plans",
+      "GHI Medicare",
+      "Great West Health Care",
+      "Healthcare Partners",
+      "HealthFirst Medicaid",
+      "Healthfirst Silver Leaf / Essential (Only Specific Provider’s)",
+      "HealthNet",
+      "HealthSmart",
+      "HIP Plans",
+      "Hip Essential Plans",
+      "Hip Medicare",
+      "Hip Medicaid",
+      "HTH WorldWide",
       "Humana",
-      "Magnacare",
-      "Medicaid",
+      "Island Group Administrator’s",
+      "Local 1199",
+      "Locals",
+      "MagnaCare Network",
       "Medicare",
-      "MetroPlus*",
-      "MultiPlan",
-      "MVP**",
+      "Meritain",
+      "MHBP",
+      "MultiPlan Network",
+      "NYS Medicaid",
       "No Fault",
-      "Northwell IPA Top Tier",
       "Oscar",
-      "Oxford",
-      "Partners Health",
+      "Oxford thru United Healthcare",
+      "Partners Health Plan",
       "PHCS",
-      "RR Medicare",
-      "Tricare",
-      "UMR",
+      "Railroad Medicare",
+      "TriCare 4 Life",
+      "TriCare North",
+      "Triad Group",
       "United Healthcare Community Plan",
-      "UHC Govt (NYShip)",
-      "US Family",
-      "Village Care Max",
-      "VNSNY",
-      "Wellcare",
-      "Wellcare Medicaid",
-      "Wellcare Medicare",
-      "Workers Compensation",
-      "WTC"
-    ];
+      "United Healthcare Plans",
+      "United HealthCare NYship (The Empire Plan)",
+      "United Healthcare Medicare",
+      "UMR",
+      "US Family Health",
+      "Workman’s Comp",
+      "Veteran’s Choice Program"
+];
 
     // Populate insurance grid
     document.addEventListener('DOMContentLoaded', function() {

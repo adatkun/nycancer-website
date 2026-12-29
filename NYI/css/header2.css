@@ -448,8 +448,13 @@ body {
   gap: 0;
 }
 
+/* Keep groups in normal block flow and scroll only the whole menu. */
 .mobile-nav.open {
-  display: flex;
+  display: block;
+  top: calc(95px + env(safe-area-inset-top, 0px));
+  padding-top: 8px;
+  padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  overscroll-behavior: contain;
   animation: slideIn 0.3s ease;
 }
 
@@ -552,6 +557,17 @@ body.mobile-menu-open {
   overflow: hidden;
 }
 
+@media (max-width: 768px) {
+  .mobile-nav.open { top: calc(77px + env(safe-area-inset-top, 0px)); }
+}
+
+.mobile-nav.open .mobile-nav-link,
+.mobile-nav.open .mobile-nav-toggle {
+  min-height: 48px;
+  line-height: 24px;
+  padding: 12px 20px;
+}
+
 /* Mobile nav section container */
 .mobile-nav-section {
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
@@ -595,13 +611,14 @@ body.mobile-menu-open {
 /* Submenu (hidden by default) */
 .mobile-nav-submenu {
   display: none;
-  flex-direction: column;
   background: rgba(0, 0, 0, 0.03);
-  overflow: hidden;
+  height: auto;
+  max-height: none;
+  overflow: visible;
 }
 
 .mobile-nav-submenu.open {
-  display: flex;
+  display: block;
   animation: slideDown 0.3s ease;
 }
 
@@ -618,7 +635,10 @@ body.mobile-menu-open {
 
 /* Submenu links */
 .mobile-nav-submenu a {
-  padding: 14px 20px 14px 36px !important;
+  padding: 11px 12px 11px 32px !important;
+  line-height: 23px;
+  min-height: 46px;
+  white-space: normal;
   font-size: 16px !important;
   color: var(--text-secondary) !important;
   border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;

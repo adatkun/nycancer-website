@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="/css/styles.css">
   <link rel="stylesheet" href="/css/header2.css">
   <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/refresh.css">
 </head>
 <body>
   <!-- Header (loaded by components.js) -->
@@ -27,7 +28,7 @@
         <span>Lung Cancer Screening</span>
       </nav>
 
-      <h1>Lung Cancer Screening</h1>
+      <h1>Lung Screening</h1>
       <p class="hero-subtitle">
         Low-dose CT (LDCT) lung cancer screening to help detect lung cancer early in eligible patients, with fast scheduling and same-day radiology reads.
       </p>
@@ -48,7 +49,7 @@
             Screening is designed for people at higher risk due to cigarette smoking history. Finding lung cancer early can improve treatment options and outcomes.
           </p>
           <p>
-            If you are not sure whether you qualify, you can use the eligibility form on this page to help guide next steps.
+            If you are not sure whether you qualify, call (833) 269-4624 to discuss next steps.
           </p>
         </div>
 
@@ -75,7 +76,7 @@
           <span class="step-number">1</span>
           <h4>Confirm Eligibility</h4>
           <p>
-            Complete the eligibility form below and review your answers for accuracy.
+            Use the <a href="https://nyimaging.com/lung-screening/">online eligibility form</a> or call (833) 269-4624.
             Our team can help guide you on next steps.
           </p>
         </div>
@@ -207,150 +208,11 @@
     </div>
   </section>
 
-  <!-- Eligibility Form Section -->
   <section class="section section-white">
-    <div class="container">
-      <h2 class="section-heading">Eligible For Lung Screening?</h2>
-      <p class="section-subheading">
-        To determine your eligibility for lung cancer screening, begin by filling out your name and contact information.
-        You will then be prompted to answer questions related to lung health, cigarette smoking habits, and other risk factors.
-        Please review your information for accuracy prior to submission.
-      </p>
-
-      <div class="callout-box mt-4">
-        <h3><i class="fas fa-circle-check"></i> Eligibility Reminder</h3>
-        <p>
-          You must be at least age 50-80 depending on insurance. This is not for cigar smokers or vaping, cigarettes only.
-        </p>
-      </div>
-
-      <form class="mt-5" id="lung-screening-form">
-        <div class="grid grid-cols-2">
-          <div class="prep-card">
-            <h4><i class="fas fa-id-card"></i> Your Information</h4>
-
-            <label class="mt-3" for="fullName">Name</label>
-            <input id="fullName" name="fullName" type="text" class="input" placeholder="Enter your Name" required>
-
-            <label class="mt-3" for="email">Email</label>
-            <input id="email" name="email" type="email" class="input" placeholder="Enter your Email" required>
-
-            <label class="mt-3" for="phone">Phone</label>
-            <input id="phone" name="phone" type="tel" class="input" placeholder="Enter your Phone" required>
-          </div>
-
-          <div class="prep-card">
-            <h4><i class="fas fa-notes-medical"></i> Screening Questions</h4>
-
-            <label class="mt-3" for="age">Age</label>
-            <input id="age" name="age" type="number" min="0" class="input" placeholder="Enter your age" required>
-
-            <label class="mt-3" for="cigaretteHistory">Do you have a cigarette smoking history?</label>
-            <select id="cigaretteHistory" name="cigaretteHistory" class="input" required>
-              <option value="" selected disabled>Select one</option>
-              <option value="yes">Yes</option>
-              <option value="no">No</option>
-            </select>
-
-            <label class="mt-3" for="currentSmoker">Are you a current cigarette smoker?</label>
-            <select id="currentSmoker" name="currentSmoker" class="input" required>
-              <option value="" selected disabled>Select one</option>
-              <option value="yes">Yes</option>
-              <option value="no">No</option>
-            </select>
-
-            <label class="mt-3" for="yearsSinceQuit">If you quit smoking cigarettes, how many years ago did you quit?</label>
-            <input id="yearsSinceQuit" name="yearsSinceQuit" type="number" min="0" class="input" placeholder="Enter number of years (if applicable)">
-
-            <label class="mt-3" for="packYears">Estimated cigarette pack-years (if known)</label>
-            <input id="packYears" name="packYears" type="number" min="0" step="0.1" class="input" placeholder="Example: 20">
-            <p class="mt-2" style="opacity:.8;">
-              Pack-years are typically calculated as packs per day multiplied by years smoked.
-            </p>
-
-            <label class="mt-3" for="symptoms">Do you currently have symptoms such as coughing up blood, unexplained weight loss, or new shortness of breath?</label>
-            <select id="symptoms" name="symptoms" class="input" required>
-              <option value="" selected disabled>Select one</option>
-              <option value="yes">Yes</option>
-              <option value="no">No</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="warning-box mt-4">
-          <h3><i class="fas fa-scale-balanced"></i> Lung Cancer Screening Portal Legal Disclosure</h3>
-          <p style="margin-bottom: 10px;">Last Updated: November 6, 2023</p>
-
-          <p>
-            By accessing and using this portal, you agree to comply with the terms and conditions below.
-          </p>
-
-          <div class="mt-3">
-            <h4>1. Purpose of the Portal</h4>
-            <p>
-              This portal is intended for informational purposes only. It provides general information about lung cancer, risk factors, screening procedures, and related resources.
-              It does not constitute medical advice, diagnosis, or treatment.
-            </p>
-
-            <h4 class="mt-3">2. Not a Substitute for Medical Advice</h4>
-            <p>
-              The information provided should not be used as a replacement for professional medical advice.
-              If you have questions or concerns about your health or screening for lung cancer, please consult a medical professional.
-            </p>
-
-            <h4 class="mt-3">3. Accuracy of Information</h4>
-            <p>
-              We strive to provide accurate and up-to-date information, but we do not warrant accuracy, completeness, or reliability.
-              Users should independently verify information before relying on it.
-            </p>
-
-            <h4 class="mt-3">4. No Doctor-Patient Relationship</h4>
-            <p>
-              No doctor-patient relationship is established by using this portal.
-              If you require medical advice or treatment, please consult a qualified healthcare provider.
-            </p>
-
-            <h4 class="mt-3">5. Third-Party Links</h4>
-            <p>
-              This portal may contain links to third-party websites for convenience.
-              We do not endorse or control external content and are not responsible for third-party information or services.
-            </p>
-
-            <h4 class="mt-3">6. Liability</h4>
-            <p>
-              We are not liable for direct or indirect damages resulting from use of this portal or its content, including errors or omissions.
-            </p>
-
-            <h4 class="mt-3">7. Modifications</h4>
-            <p>
-              We may modify, update, or remove content at our discretion without notice.
-              Continued use after changes constitutes acceptance of modified terms.
-            </p>
-          </div>
-
-          <div class="mt-4">
-            <label class="mt-3" style="display:flex; gap:10px; align-items:flex-start; cursor:pointer;">
-              <input type="checkbox" id="disclosureAgree" name="disclosureAgree" required style="margin-top:4px;">
-              <span>
-                I have read, understood, and agree to the terms and conditions in this Legal Disclosure.
-              </span>
-            </label>
-          </div>
-        </div>
-
-        <div class="cta-buttons mt-5" style="justify-content:flex-start;">
-          <button type="submit" class="btn btn-white">
-            <i class="fas fa-paper-plane"></i> Submit
-          </button>
-          <a href="tel:833-269-4624" class="btn btn-outline">
-            <i class="fas fa-phone"></i> Call 833-269-4624
-          </a>
-        </div>
-
-        <p class="mt-3" style="opacity:.75;">
-          Submitting this form does not schedule an appointment. Our team may contact you regarding next steps.
-        </p>
-      </form>
+    <div class="container text-center">
+      <h2 class="section-heading">Questions about eligibility?</h2><p class="text-center"><a class="btn btn-primary" href="https://nyimaging.com/lung-screening/">Open the screening form</a></p>
+      <p class="section-subheading">Call New York Imaging Specialists and ask about lung screening.</p>
+      <a class="btn btn-primary" href="tel:+18332694624">Call (833) 269-4624</a>
     </div>
   </section>
 
@@ -368,7 +230,7 @@
         <a href="tel:833-269-4624" class="btn btn-white">
           <i class="fas fa-phone"></i> Call 833-269-4624
         </a>
-        <a href="/appointments" class="btn btn-outline">
+        <a href="https://ny.sherpahealth.ai/web-contact/nyimaging/" class="btn btn-outline">
           <i class="fas fa-calendar-alt"></i> Book Online
         </a>
       </div>
@@ -379,54 +241,10 @@
   <div id="footer-placeholder"></div>
 
   <!-- JavaScript -->
-  <script src="/js/navigation.js"></script>
+  
   <script src="/js/components.js"></script>
   <script src="/js/header-scroll.js"></script>
 
-  <script>
-    // Basic client-side validation and user-friendly messaging
-    (function () {
-      const form = document.getElementById("lung-screening-form");
-
-      function showAlert(message) {
-        // Replace with your site toast/modal if you have one
-        alert(message);
-      }
-
-      form.addEventListener("submit", function (e) {
-        e.preventDefault();
-
-        const age = Number(document.getElementById("age").value || 0);
-        const cigaretteHistory = document.getElementById("cigaretteHistory").value;
-        const symptoms = document.getElementById("symptoms").value;
-
-        if (!age || age < 0) {
-          showAlert("Please enter a valid age.");
-          return;
-        }
-
-        if (age < 50 || age > 80) {
-          showAlert("Based on the age entered, you may not meet the typical age range of 50-80 depending on insurance. Please call to discuss options.");
-          return;
-        }
-
-        if (cigaretteHistory !== "yes") {
-          showAlert("This screening portal is intended for patients with a cigarette smoking history. Please call if you have questions about other screening options.");
-          return;
-        }
-
-        if (symptoms === "yes") {
-          showAlert("If you have concerning symptoms, please contact your healthcare provider promptly. Screening is generally intended for patients without symptoms.");
-          return;
-        }
-
-        // At this point, form data could be sent to your backend.
-        // Example: fetch("/api/lung-screening", { method: "POST", body: new FormData(form) })
-
-        showAlert("Thank you. Your information has been submitted. Our team may contact you regarding next steps.");
-        form.reset();
-      });
-    })();
-  </script>
+  
 </body>
 </html>

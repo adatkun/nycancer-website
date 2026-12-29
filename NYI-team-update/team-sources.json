@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Dr. Tony Abraham",
+    "role": "Chief of Nuclear Medicine & Theranostics",
+    "team": "Radiologists",
+    "profile": "/providers/tony-abraham.html",
+    "image": "/img/providers/tony-abraham.webp",
+    "bio": "Dr. Abraham specializes in molecular imaging and radioligand therapy. He completed a PET/CT and nuclear oncology fellowship at Memorial Sloan Kettering and previously directed Montefiore’s nuclear medicine residency.",
+    "source": "https://nyimaging.com/people/dr_tony_abraham",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/TonyAbraham_300dpi_new.jpg"
+  },
+  {
+    "name": "Dr. Kristine Pysarenko",
+    "role": "Chief of Breast Imaging",
+    "team": "Radiologists",
+    "profile": "/providers/kristine-pysarenko.html",
+    "image": "/img/providers/kristine-pysarenko.webp",
+    "bio": "Dr. Pysarenko reads 3D mammograms, breast ultrasound studies and breast MRIs. She performs image-guided biopsies and helps surgeons locate areas of concern before surgery.",
+    "source": "https://nyimaging.com/people/dr_kristine_pysarenko",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/KristinePysarenko_WEB_1.png"
+  },
+  {
+    "name": "Dr. Krystal Airola",
+    "role": "Breast Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/krystal-airola.html",
+    "image": "/img/providers/krystal-airola.webp",
+    "bio": "Dr. Airola specializes in breast imaging. She earned her medical degree at the Medical University of South Carolina and completed fellowship training at New York University.",
+    "source": "https://nyimaging.com/people/dr_krystal_airola",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/krystalairola_web.jpg"
+  },
+  {
+    "name": "Dr. Varghese Cherian",
+    "role": "Chief of Chest Imaging",
+    "team": "Radiologists",
+    "profile": "/providers/varghese-cherian.html",
+    "image": "/img/providers/varghese-cherian.webp",
+    "bio": "Dr. Cherian leads chest imaging. At Stony Brook Medicine, he previously led the divisions responsible for advanced cardiac imaging and emergency imaging.",
+    "source": "https://nyimaging.com/people/dr-varghese-cherian",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/Cherian_150dpi2_no3hCcI.jpg"
+  },
+  {
+    "name": "Dr. Matthew Comito",
+    "role": "Chief Radiology Officer",
+    "team": "Radiologists",
+    "profile": "/providers/matthew-comito.html",
+    "image": "/img/providers/matthew-comito.webp",
+    "bio": "Dr. Comito focuses on the abdomen and pelvis. His MRI work includes evaluating the prostate, pancreas and liver, as well as staging rectal cancer.",
+    "source": "https://nyimaging.com/people/matthew_comito",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/Comito_72dpi_1.jpg"
+  },
+  {
+    "name": "Dr. Pejman Dalaie",
+    "role": "Nuclear Medicine Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/pejman-dalaie.html",
+    "image": "/img/providers/pejman-dalaie.webp",
+    "bio": "Dr. Dalaie’s nuclear medicine practice includes PET/CT, cardiac SPECT and targeted treatments for neuroendocrine tumors. His research has explored how to extract more information from cardiac scans.",
+    "source": "https://nyimaging.com/people/pejman_dalaie",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/PejmanDalaie_WEB_1.jpg"
+  },
+  {
+    "name": "Dr. Anthony Danilenko",
+    "role": "Board-Certified Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/anthony-danilenko.html",
+    "image": "/img/providers/anthony-danilenko.webp",
+    "bio": "Dr. Danilenko specializes in breast imaging. He studied physics at Stony Brook University before earning his medical degree at NYIT College of Osteopathic Medicine.",
+    "source": "https://nyimaging.com/people/dr_anthony_danilenko",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/AnthonyDanilenko_WEB.png"
+  },
+  {
+    "name": "Dr. Michael Drabkin",
+    "role": "Chief of Interventional Radiology & Interventional Oncology",
+    "team": "Radiologists",
+    "profile": "/providers/michael-drabkin.html",
+    "image": "/img/providers/michael-drabkin.webp",
+    "bio": "Dr. Drabkin leads interventional radiology and interventional oncology. His work combines diagnostic imaging with minimally invasive, image-guided procedures.",
+    "source": "https://nyimaging.com/people/michael-j-drabkin-md",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/Drabkin_72dpi-2_5bNvuJG.jpg"
+  },
+  {
+    "name": "Dr. Jared Dunkin",
+    "role": "Chief of Neuroradiology",
+    "team": "Radiologists",
+    "profile": "/providers/jared-dunkin.html",
+    "image": "/img/providers/jared-dunkin.webp",
+    "bio": "Dr. Dunkin leads neuroradiology. At John T. Mather Memorial Hospital he directed the diagnostic radiology residency and helped lead training in interventional radiology.",
+    "source": "https://nyimaging.com/people/jareddunkin",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/Dunkin_73_300x400.jpg"
+  },
+  {
+    "name": "Dr. Dinko Franceschi",
+    "role": "Nuclear Medicine Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/dinko-franceschi.html",
+    "image": "/img/providers/dinko-franceschi.webp",
+    "bio": "Dr. Franceschi works in nuclear medicine, including PSMA imaging for prostate cancer. He trained at Johns Hopkins and Brigham and Women’s Hospital.",
+    "source": "https://nyimaging.com/people/dr_dinko_franceschi",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/DinkoFranceschi_WEB.jpg"
+  },
+  {
+    "name": "Dr. Stacey Gandhi",
+    "role": "Breast Imaging Director",
+    "team": "Radiologists",
+    "profile": "/providers/stacey-gandhi.html",
+    "image": "/img/providers/stacey-gandhi.webp",
+    "bio": "Dr. Gandhi directs breast imaging. Her practice includes 3D mammography, ultrasound, MRI and image-guided procedures. She earned her medical degree at Northwestern University.",
+    "source": "https://nyimaging.com/people/dr_stacey_gandhi",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/staceyghandi_web_1.jpg"
+  },
+  {
+    "name": "Dr. Anthony Gilet",
+    "role": "Chief of Body Imaging",
+    "team": "Radiologists",
+    "profile": "/providers/anthony-gilet.html",
+    "image": "/img/providers/anthony-gilet.webp",
+    "bio": "Dr. Gilet leads body imaging. He was chief resident in radiology at Stony Brook and went on to complete an MRI fellowship at New York University.",
+    "source": "https://nyimaging.com/people/anthony-gilet-md",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/Gilet_300dpi.jpg"
+  },
+  {
+    "name": "Dr. Cathleen Heffernan",
+    "role": "Board-Certified Breast Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/cathleen-heffernan.html",
+    "image": "/img/providers/cathleen-heffernan.webp",
+    "bio": "Dr. Heffernan specializes in breast imaging at East End Health & Imaging Center. She completed medical school and her diagnostic radiology residency at NYU.",
+    "source": "https://nyimaging.com/people/dr_cathleen_heffernan",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/CathleenHeffernan_WEB.png"
+  },
+  {
+    "name": "Dr. Osama Hussaini",
+    "role": "Board-Certified Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/osama-hussaini.html",
+    "image": "/img/providers/osama-hussaini.webp",
+    "bio": "Dr. Hussaini practices diagnostic radiology. His training included a residency at Stony Brook University Hospital and a fellowship at Thomas Jefferson University Hospital.",
+    "source": "https://nyimaging.com/people/dr_osama_hussaini",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/OsamaHussain_WEB_3.png"
+  },
+  {
+    "name": "Dr. Changping Jia",
+    "role": "Board-Certified Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/changping-jia.html",
+    "image": "/img/providers/changping-jia.webp",
+    "bio": "Dr. Jia works in cancer imaging and nuclear medicine. His practice includes PET/CT, nuclear cardiology and treatments that use targeted radiopharmaceuticals.",
+    "source": "https://nyimaging.com/people/dr_changping_jia",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/ChangpingJia_WEB.png"
+  },
+  {
+    "name": "Dr. Kenny Lien",
+    "role": "Board-Certified Interventional Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/kenny-lien.html",
+    "image": "/img/providers/kenny-lien.webp",
+    "bio": "Dr. Lien performs minimally invasive procedures in an outpatient setting. His clinical interests include caring for people with cancer and treating lower back pain.",
+    "source": "https://nyimaging.com/people/dr_kenny_lien",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/KennyLien_WEB_1.png"
+  },
+  {
+    "name": "Dr. Tiffany Newman",
+    "role": "Board-Certified Breast Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/tiffany-newman.html",
+    "image": "/img/providers/tiffany-newman.webp",
+    "bio": "Dr. Newman performs breast biopsies guided by ultrasound, mammography or MRI. She also reads general ultrasound studies, X-rays and CT scans of the body.",
+    "source": "https://nyimaging.com/people/dr_tiffany_m_newman",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/TiffanyNewman_WEB_1.jpg"
+  },
+  {
+    "name": "Dr. Jennifer Ripton-Snyder",
+    "role": "Breast Radiology",
+    "team": "Radiologists",
+    "profile": "/providers/jennifer-ripton-snyder.html",
+    "image": "/img/providers/jennifer-ripton-snyder.webp",
+    "bio": "Dr. Ripton-Snyder specializes in breast and pediatric imaging. After her diagnostic radiology residency, she completed a breast imaging fellowship and further training in pediatric imaging.",
+    "source": "https://nyimaging.com/people/jennifer_ripton_snyder",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/jenniferriptonsnyder_web.jpg"
+  },
+  {
+    "name": "Dr. Julian Safir",
+    "role": "Board-Certified Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/julian-safir.html",
+    "image": "/img/providers/julian-safir.webp",
+    "bio": "Dr. Safir completed his diagnostic radiology residency at Montefiore and Albert Einstein College of Medicine. He pursued additional training in MRI at New York University.",
+    "source": "https://nyimaging.com/people/julian-safir",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/JulianSafir_WEB.png"
+  },
+  {
+    "name": "Dr. Lachlan Smith",
+    "role": "Body/Cardiovascular Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/lachlan-smith.html",
+    "image": "/img/providers/lachlan-smith.webp",
+    "bio": "Dr. Smith interprets cardiovascular CT angiography and MRI. His abdominal imaging work focuses on the liver, kidneys and adrenal glands.",
+    "source": "https://nyimaging.com/people/dr_lachlan_mcg_smith",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/lachlansmith_web_1.jpg"
+  },
+  {
+    "name": "Dr. Mahsa Hoshmand Kochi",
+    "role": "Board-Certified Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/mahsa-hoshmand-kochi.html",
+    "image": "/img/providers/mahsa-hoshmand-kochi.webp",
+    "bio": "Dr. Hoshmand Kochi specializes in chest and body imaging. Her work includes developing chest imaging protocols and reading scans for emergency, hospital and outpatient care.",
+    "source": "https://nyimaging.com/people/mahsa_hoshmand_kochi",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/MahsaKochi_WEB.png"
+  },
+  {
+    "name": "Dr. Corinne Tobin",
+    "role": "Board-Certified Breast Radiologist",
+    "team": "Radiologists",
+    "profile": "/providers/corinne-tobin.html",
+    "image": "/img/providers/corinne-tobin.webp",
+    "bio": "Dr. Tobin interprets 3D mammograms, breast ultrasounds and breast MRIs. She also performs breast biopsies with mammographic, ultrasound and MRI guidance.",
+    "source": "https://nyimaging.com/people/corinne-e-tobin",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/CorinneTobin_WEB.png"
+  },
+  {
+    "name": "Keith Alvarado",
+    "role": "Registered Radiology Assistant",
+    "team": "Clinical team",
+    "profile": "/providers/keith-alvarado.html",
+    "image": "/img/providers/keith-alvarado.webp",
+    "bio": "Keith Alvarado works in interventional radiology. His experience includes helping with biopsies, venous access and procedures to drain fluid through small incisions.",
+    "source": "https://nyimaging.com/people/keith_alvarado",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/KeithAlvarado_WEB.png"
+  },
+  {
+    "name": "Jeanette Batista",
+    "role": "Nurse Practitioner",
+    "team": "Clinical team",
+    "profile": "/providers/jeanette-batista.html",
+    "image": "/img/providers/jeanette-batista.webp",
+    "bio": "Jeanette Batista is a family nurse practitioner with experience caring for hematology and oncology patients in clinics, surgery, emergency care and clinical trials.",
+    "source": "https://nyimaging.com/people/jeanette_batista",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/JeanetteBatista_WEB.png"
+  },
+  {
+    "name": "Andreea Birtan",
+    "role": "Physician Assistant",
+    "team": "Clinical team",
+    "profile": "/providers/andreea-birtan.html",
+    "image": "/img/providers/andreea-birtan.webp",
+    "bio": "Andreea Birtan evaluates patients, helps develop treatment plans and coordinates care. Her background spans medical and surgical settings.",
+    "source": "https://nyimaging.com/people/andreea_birtan",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/AndreeaBirtan_WEB_RSRz7oe.png"
+  },
+  {
+    "name": "Joseph Ferreri",
+    "role": "Registered Radiology Assistant",
+    "team": "Clinical team",
+    "profile": "/providers/joseph-ferreri.html",
+    "image": "/img/providers/joseph-ferreri.webp",
+    "bio": "Joseph Ferreri has worked in interventional radiology for more than two decades. He began his imaging training at the Central Suffolk School of Radiologic Technology.",
+    "source": "https://nyimaging.com/people/joseph_ferreri",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/josephferreri_web_2.jpg"
+  },
+  {
+    "name": "Jessica Messina",
+    "role": "Physician Assistant",
+    "team": "Clinical team",
+    "profile": "/providers/jessica-messina.html",
+    "image": "/img/providers/jessica-messina.webp",
+    "bio": "Jessica Messina brings experience in trauma and acute care surgery to her work as a physician assistant, including caring for patients with complex, urgent needs.",
+    "source": "https://nyimaging.com/people/jessica_messina",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/JessicaMessina_WEB.png"
+  },
+  {
+    "name": "Timothy Wintz",
+    "role": "SVP Imaging East & Interventional Pain",
+    "team": "Administration",
+    "profile": "/providers/timothy-wintz.html",
+    "image": "/img/providers/timothy-wintz.webp",
+    "bio": "Timothy Wintz oversees imaging operations across the eastern region. He previously directed MRI and trained at the Peconic Bay School of Radiologic Technology.",
+    "source": "https://nyimaging.com/people/timothy_wintz",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/106C591F-29C4-4243-AAB1-03C139727E76.PNG"
+  },
+  {
+    "name": "Jarett Greenside",
+    "role": "SVP Imaging West & Interventional Pain",
+    "team": "Administration",
+    "profile": "/providers/jarett-greenside.html",
+    "image": "/img/providers/jarett-greenside.webp",
+    "bio": "Jarett Greenside manages imaging operations in the western region. He trained in radiography at Mercy Medical Center and earned a master’s degree in healthcare administration at Stony Brook.",
+    "source": "https://nyimaging.com/people/jarett_greenside",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/JarretGreenside_WEB_1.jpg"
+  },
+  {
+    "name": "Dakota Spataro",
+    "role": "Director of Ultrasound",
+    "team": "Administration",
+    "profile": "/providers/dakota-spataro.html",
+    "image": "/img/providers/dakota-spataro.webp",
+    "bio": "Dakota Spataro leads ultrasound services. Her sonography training spans abdominal, vascular, obstetric and gynecologic, breast and cardiac imaging.",
+    "source": "https://nyimaging.com/people/dakota_spataro",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/DakotaSpataro_Headshot_WEB_1.jpg"
+  },
+  {
+    "name": "Brittany Caban",
+    "role": "Director of Breast Imaging",
+    "team": "Administration",
+    "profile": "/providers/brittany-caban.html",
+    "image": "/img/providers/brittany-caban.webp",
+    "bio": "Brittany Caban oversees mammography, trains technologists and helps the department meet imaging quality standards. She holds certifications in radiology and mammography.",
+    "source": "https://nyimaging.com/people/brittany_caban",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/BrittanyCaban_WEB_1.jpg"
+  },
+  {
+    "name": "Ana Pakal",
+    "role": "Senior Director of Nuclear Medicine & Theranostics",
+    "team": "Administration",
+    "profile": "/providers/ana-pakal.html",
+    "image": "/img/providers/ana-pakal.webp",
+    "bio": "Ana Pakal leads nuclear medicine and theranostics. Her background includes nuclear cardiology and oncology, with certifications in nuclear medicine and CT.",
+    "source": "https://nyimaging.com/people/ana_pakal",
+    "originalPhoto": "https://nyimaging.com/media/profile_pic/AnnaPaka_WEB_1.jpg"
+  }
+]

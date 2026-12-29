@@ -69,6 +69,10 @@ async function initializeSite() {
   // Load footer (if placeholder exists)
   if (document.getElementById("footer-placeholder")) {
     await loadComponent("footer-placeholder", "/footer.html");
+
+    // Keep the copyright year current
+    const footerYear = document.getElementById("footer-year");
+    if (footerYear) footerYear.textContent = new Date().getFullYear();
   }
 
   // Load "Why Choose NYI" section (if placeholder exists)
@@ -84,7 +88,7 @@ async function initializeSite() {
     console.log("✓ Mobile menu setup complete");
   } else {
     console.error(
-      "✗ setupMobileMenu function not found. Make sure navigation.js is loaded."
+      "✗ setupMobileMenu function not found. Make sure header-scroll.js is loaded."
     );
   }
 
@@ -124,12 +128,12 @@ document.addEventListener("DOMContentLoaded", function () {
  * This website uses JavaScript for several key features:
  *
  * 1. COMPONENT LOADING (components.js)
- *    - Loads header.html and footer.html into placeholder divs
+ *    - Loads header2.html and footer.html into placeholder divs
  *    - Keeps code DRY (Don't Repeat Yourself)
  *    - Makes updates easier - change once, affects all pages
  *    - Waits for components to load before initializing functionality
  *
- * 2. MOBILE NAVIGATION (navigation.js)
+ * 2. MOBILE NAVIGATION (header-scroll.js)
  *    - Creates hamburger menu on mobile devices
  *    - Toggles mobile menu open/closed
  *    - Prevents body scroll when menu is open
