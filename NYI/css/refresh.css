@@ -223,7 +223,7 @@ body{font-family:"Titillium Web","Segoe UI",Arial,sans-serif}
 .home .exam-list{border-color:#c7c8db}
 .exam-list a{color:#343b69}
 .exam-list svg,.exam-list span,.places span{color:#087e89;stroke:#087e89}
-.home .centers,.roster .team-top{background:linear-gradient(112deg,#f5f5fb 71%,#eeeff7 71%,#fff 83%,#f3f3f9 83%)}
+.home .centers,.roster .team-top,.directory-page .directory-top{background:linear-gradient(112deg,#f5f5fb 71%,#eeeff7 71%,#fff 83%,#f3f3f9 83%)}
 .home .places img,.roster .team-card-photo,.record-row img{border-radius:0 0 48px 0;border-bottom:4px solid #4b4089}
 .home .places h3,.roster .team-card-name{color:#423979}
 .roster .team-controls button{border-radius:32px;background:var(--campaign)}
@@ -255,7 +255,7 @@ body{font-family:"Titillium Web","Segoe UI",Arial,sans-serif}
 .scan-header .nav-angle,.mobile-nav .nav-angle{display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 1.7px 1.7px 0;transform:rotate(45deg);margin:-4px 2px 0 3px}
 .home .row a span,.home .intro .actions a span,.home .exam-list span,.home .places h3 span{display:inline-block;position:relative;width:16px;height:12px;font-size:0;vertical-align:middle}
 .home .row a span,.home .intro .actions a span{margin-left:4px}
-.home .exam-list span,.home .places h3 span{transform:rotate(-45deg);align-self:center}
+
 .home :is(.row a,.intro .actions a,.exam-list a,.places h3) span:before,.home :is(.row a,.intro .actions a,.exam-list a,.places h3) span:after{content:"";position:absolute;top:5px;left:0;width:15px;border-top:1.7px solid currentColor}
 .home :is(.row a,.intro .actions a,.exam-list a,.places h3) span:after{top:1.5px;left:6px;transform:rotate(45deg);width:9px;height:9px;border-right:1.7px solid currentColor;box-sizing:border-box}
 @media(max-width:359px){.home .actions{gap:10px}.home .actions a{font-size:14px}.home .actions a:first-child{padding:11px 12px}}
@@ -275,3 +275,8 @@ body{font-family:"Titillium Web","Segoe UI",Arial,sans-serif}
 .mobile-nav .mobile-call-btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;margin:8px 0;border:2px solid var(--nyi-navy);border-radius:var(--radius-full);background:#fff;color:var(--nyi-navy);font-weight:500}
 .mobile-nav .nav-angle{transition:transform .2s}
 .mobile-nav-toggle.active .nav-angle{transform:rotate(225deg);margin-top:4px}
+
+/* Location service links use the same Font Awesome icons as the service directory. */
+.associated a.location-service-link { display:inline-flex; align-items:center; gap:10px; max-width:100%; vertical-align:top; }
+.location-service-link i { color:var(--nyi-navy); font-size:24px; width:28px; flex:0 0 28px; text-align:center; }
+.location-service-link span { min-width:0; }

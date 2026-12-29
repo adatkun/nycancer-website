@@ -10,8 +10,9 @@
   <link rel="stylesheet" href="/css/header2.css">
   <link rel="stylesheet" href="/css/footer.css">
   <link rel="stylesheet" href="/css/refresh.css">
+<link rel="stylesheet" href="/css/editorial.css">
 </head>
-<body>
+<body class="nyi-unified nyi-editorial">
   <!-- Header -->
   <div id="header-placeholder"></div>
 
@@ -20,7 +21,7 @@
 
 
   <!-- ===== PAGE HERO WITH BACKGROUND IMAGE ===== -->
-<section class="page-hero" style="background-image: url('/img/about01.jpg'); background-size: cover; background-position: center;">
+<section class="page-hero has-editorial-photo"><div class="editorial-hero-inner">
   <div class="page-hero-overlay"></div>
   <div class="container page-hero-content">
     <nav class="breadcrumb">
@@ -31,7 +32,9 @@
     <h1>About New York Imaging Specialists</h1>
     <p class="hero-subtitle">Providing the highest-quality advanced imaging in a patient-centered, compassionate environment — with the comfort and convenience of being close to home.</p>
   </div>
-</section>
+
+  <figure class="editorial-hero-media" aria-hidden="true"><img src="/img/about01.jpg" alt=""></figure>
+</div></section>
 
 
     <!-- Our Mission Section -->
@@ -141,24 +144,7 @@
     </section>
 
     <!-- CTA Section -->
-    <section class="provider-cta-section">
-      <div class="container">
-        <div class="cta-content">
-          <h2>The Future of Medical Imaging is Clear</h2>
-          <p>
-            Experience the difference of community-based imaging care that combines advanced technology with genuine compassion. Schedule your appointment today.
-          </p>
-          <div class="cta-buttons">
-            <a href="https://ny.sherpahealth.ai/web-contact/nyimaging/" class="btn btn-primary btn-lg">
-              <i class="fas fa-calendar-check"></i> Schedule an Appointment
-            </a>
-            <a href="/locations" class="btn btn-secondary btn-lg">
-              <i class="fas fa-location-dot"></i> Find a Location
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
+    
   </main>
 
   <!-- Footer -->
@@ -212,6 +198,27 @@
       .content-wrapper p {
         font-size: 16px;
       }
+    }
+    /* About page spacing */
+    .nyi-editorial main > .section,
+    .nyi-editorial main > .provider-cta-section,
+    .nyi-editorial main > .page-hero.has-editorial-photo {
+      padding-block: clamp(30px, 4vw, 52px);
+    }
+    .nyi-editorial main .content-wrapper { margin-inline: 0; }
+    .nyi-editorial main .content-wrapper h2 { margin-bottom: 16px; }
+    .nyi-editorial main .content-wrapper h3 { margin: 28px 0 8px; }
+    .nyi-editorial main .content-wrapper p { margin: 0 0 16px; }
+    .nyi-editorial main .content-wrapper p:last-child,
+    .nyi-editorial main .info-card p:last-child,
+    .nyi-editorial .site-footer { margin: 0; }
+    .nyi-editorial main .grid { gap: 24px 32px; }
+    .nyi-editorial main .info-card { padding: 20px 0 0; }
+    .nyi-editorial main .cta-content p { margin: 0 0 22px; }
+    @media (max-width: 640px) {
+      .nyi-editorial main .grid { row-gap: 20px; }
+      .nyi-editorial main .info-card { padding-top: 16px; }
+      .nyi-editorial main .cta-buttons .btn { width: 100%; padding-inline: 12px; }
     }
   </style>
 </body>

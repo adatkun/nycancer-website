@@ -1,0 +1,46 @@
+/* Shared directory design, aligned with the homepage and team roster. */
+.directory-page .directory-wrap,.directory-page main > .section > .container {width:min(89%,1200px);max-width:1200px;margin:auto;padding-inline:0}
+.directory-top{padding:52px 0 36px}
+.directory-top h1{color:#142f4c;letter-spacing:-.04em;font-size:clamp(38px,5vw,62px);line-height:1.09;margin:0 0 14px;font-weight:600}
+.directory-top p{font-size:20px;line-height:1.55;color:#385165;margin:0;max-width:760px}
+.directory-page main > .section{padding:36px 0 64px;background:white}
+.locations-directory .location-search-wrapper{border:1px solid #92adb1;border-radius:6px;box-shadow:none}
+.locations-directory .location-search-wrapper:focus-within{border-color:#126b73;box-shadow:0 0 0 2px #126b7322}
+.locations-directory .location-search-wrapper.has-suggestions{border-radius:6px 6px 0 0}
+.locations-directory .location-search-input{padding-block:14px;color:#142f4c}
+.locations-directory .search-suggestions-dropdown{border-color:#92adb1;border-radius:0 0 6px 6px}
+.locations-directory .filter-bar{background:transparent;box-shadow:none;border:0;border-radius:0;padding:0 0 20px;border-bottom:1px solid #d6e2e6}
+.locations-directory .filter-btn{border:1px solid #b6cdd0;border-radius:6px;background:white;color:#142f4c;box-shadow:none}
+.locations-directory .filter-btn.active{background:#116872;border-color:#116872;color:white}
+.locations-directory .filter-btn:not(.active):hover{background:#eaf4f3;color:#142f4c}
+.locations-directory .results-count{color:#126b73;font-size:18px}
+.locations-directory .locations-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 28px}
+.locations-directory .locations-grid.list-view{grid-template-columns:1fr}
+.locations-directory .location-card,.locations-directory .location-card-link:hover .location-card{border:0;border-radius:0;box-shadow:none;transform:none;background:transparent;overflow:visible}
+.locations-directory .location-image{height:auto;aspect-ratio:1.75;border-radius:10px;background:#eaf4f3}
+.locations-directory .location-image img{transform:none;display:block}
+.locations-directory .location-content{padding:14px 0 0}
+.locations-directory .location-name{color:#142f4c;font-size:clamp(20px,2vw,24px);letter-spacing:-.025em;line-height:1.25;margin:0 0 9px}
+.locations-directory .location-card-link:hover .location-name{color:#142f4c;text-decoration:underline;text-underline-offset:4px}
+.locations-directory .location-info{margin:0;flex-grow:0}
+.locations-directory .location-info-item{font-size:16px;line-height:1.4;margin-bottom:5px}
+.locations-directory .location-specialties{margin:0;padding-top:12px;min-height:0;gap:6px}
+.locations-directory .specialty-tag{background:#eaf4f3;border:0;border-radius:5px;color:#12616a;font-size:13px;padding:4px 8px}
+.services-directory .service-directory-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 30px;border-top:1px solid #d6e2e6}
+.services-directory .info-card-link{display:block;height:100%;border-bottom:1px solid #d6e2e6}
+.services-directory .info-card-link .info-card,.services-directory .info-card-link:hover .info-card{background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;text-align:left;padding:26px 8px 26px 0;display:block;height:100%}
+.services-directory .info-card i{color:#126b73;font-size:32px;margin:0 0 15px;display:block}
+.services-directory .info-card h4{display:flex;align-items:baseline;gap:12px;color:#142f4c;font-size:24px;line-height:1.2;letter-spacing:-.025em;margin:0 0 10px}
+.services-directory .directory-arrow{margin-left:auto;color:#126b73;font-weight:400}
+.services-directory .info-card p{color:#465c6e;font-size:17px;line-height:1.5;margin:0}
+.services-directory .info-card-link:hover h4{text-decoration:underline;text-underline-offset:4px;color:#142f4c}
+.services-directory .provider-cta-section{background:#eaf4f3;color:#142f4c;padding:48px 6%;text-align:left}
+.services-directory .provider-cta-section::before{display:none}
+.services-directory .provider-cta-section .cta-content{max-width:1200px;margin:auto;text-align:left}
+.services-directory .provider-cta-section .cta-content h2{color:#142f4c;font-size:clamp(28px,3vw,40px);letter-spacing:-.035em}
+.services-directory .provider-cta-section .cta-content p{color:#385165}
+.services-directory .provider-cta-section .cta-buttons{justify-content:flex-start}
+.services-directory .provider-cta-section .btn-blue{background:#116872;color:white}
+.services-directory .provider-cta-section .btn-secondary{background:white;color:#126b73;border:1px solid #92adb1}
+@media(max-width:950px){.locations-directory .locations-grid,.services-directory .service-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.directory-top{padding:28px 0}.directory-page main > .section{padding:24px 0 40px}.locations-directory .locations-grid,.services-directory .service-directory-grid{grid-template-columns:1fr;gap:24px}.services-directory .service-directory-grid{gap:0}.locations-directory .filter-bar{padding:12px}.locations-directory .location-name{font-size:23px}.directory-top p{font-size:18px}}
